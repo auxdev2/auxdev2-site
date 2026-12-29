@@ -14,6 +14,10 @@ Live: https://auxdev2.github.io/auxdev2-site/
 - Language chips filter by language, with a count per language.
 - Sort by recently updated, most stars, or name.
 - Dark theme, single column on phones, responsive grid on wider screens.
+- Motion with plain JavaScript: cards rise in one after another on load, and when
+  you search or switch language they glide to their new positions (FLIP) instead
+  of jumping; a soft glow follows the pointer across a card on desktop. All of it
+  is transform/opacity only and switches off under `prefers-reduced-motion`.
 - The last successful response is kept in `localStorage`, so a rate-limited or
   offline reload still shows the project list instead of an empty page.
 
